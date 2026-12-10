@@ -1,14 +1,14 @@
 {
   "window": 200,
   "data_info": {
-    "n_issues": 8836,
+    "n_issues": 8837,
     "first": "2002001",
-    "last": "2026328"
+    "last": "2026329"
   },
   "pool_size": 9053550,
   "combo": {
     "h": "1*b3+3*S+2*bsg2+7",
-    "t": "1*b2+3*sp+1*bL+6",
+    "t": "2*P2+3*gL+2*PL+6",
     "o": "1*sum2+2*So+1*gL+8"
   },
   "rates": {
